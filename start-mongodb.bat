@@ -1,0 +1,6 @@
+@echo off
+echo Creating MongoDB data directory...
+md "C:\data\db"
+
+echo Starting MongoDB server...
+"C:\Program Files\MongoDB\Server\8.2\bin\mongod.exe" --dbpath="C:\data\db"
